@@ -6,7 +6,7 @@ This repository is associated to the paper "Kriging prior Regression: A Case for
 
 2_Apply_models -> Contains R and Python-scripts to run TabPFN with the different spatial techniques (Python), and kriging models (R).
 
-1_Prepare_datasets -> Contains the R-scripts to create the features for the spatial techniques (e.g., KpR).
+3_Analyse -> Contains the R-scripts to analyse the results, to create figures and tables.
 
 Borders -> Contains the boundaries of the fields (excluding SA.112 and RP.62).
 

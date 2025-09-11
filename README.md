@@ -6,7 +6,7 @@ Results -> Contains the predictions for the datasets and the validation results 
 
 Tables -> Contains the tables supporting the results of the paper (but the order was sometimes changed in the paper).
 
-Figures -> Repo to generate the Figures from "3_Analyse", else .tiff files have been to large for GitHub. Contains Fig. 1.
+Figures -> Repo to generate the Figures from "3_Analyse", else .tiff files have been to large for GitHub. Contains Fig. 1. and 2, as they cannot be generated from the code.
 
 3_Analyse -> Contains the R-scripts to analyse the modelling results and create figures+tables.
 

@@ -3,13 +3,21 @@ This repository is associated to the paper "Kriging prior Regression: A Case for
 
 # Structure
 Results -> Contains the predictions for the datasets and the validation results (e.g., R2) from the benchmark.
+
 Tables -> Contains the tables supporting the results of the paper (but the order was sometimes changed in the paper).
+
 Figures -> Contains the figures supporting the results of the paper.
+
 3_Analyse -> Contains the R-scripts to analyse the modelling results and create figures+tables.
+
 2_Apply_models -> Contains R and Python-scripts to run TabPFN with the different spatial techniques (Python), and kriging models (R).
+
 Figures -> Contains the boundaries of the fields (excluding SA.112 and RP.62).
+
 1_Prepare_datasets -> Contains the R-scripts to create the features for the spatial techniques (e.g., KpR).
+
 Residuals -> Contains the residuals for RK.
+
 Residuals -> Contains the datasets with adjusted spatial features to run TabPFN in Python.
 
 # Contact

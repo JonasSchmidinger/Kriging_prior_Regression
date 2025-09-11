@@ -1,0 +1,9 @@
+"Method","Mean R2","Median R2","SD R2"
+"OK",0.501,0.54,0.203
+"TabPFN",0.56,0.576,0.231
+"TabPFN-RK",0.585,0.582,0.209
+"TabPFN-KpR",0.597,0.598,0.213
+"Multiple linear regression",0.328,0.402,0.345
+"Support vector regression",0.463,0.487,0.264
+"Random forest",0.502,0.484,0.254
+"CatBoost",0.507,0.476,0.246

@@ -1,2 +1,18 @@
-# Kriging_prior_Regression
-This repository is associated to the paper "Kriging prior Regression: A Case for Kriging-Based Spatial Features with TabPFN in Soil Mapping"
+# Kriging_prior_Regression Rep
+This repository is associated to the paper "Kriging prior Regression: A Case for Kriging-Based Spatial Features with TabPFN in Soil Mapping". Keep in mind that we did not have the rights to share the SA.112 and RP.62 coordinates. Hence, we have mostly commented out SA.112 and RP.62 in the scripts to not raise errors. 
+
+# Structure
+Results -> Contains the predictions for the datasets and the validation results (e.g., R2) from the benchmark.
+Tables -> Contains the tables supporting the results of the paper (but the order was sometimes changed in the paper).
+Figures -> Contains the figures supporting the results of the paper.
+3_Analyse -> Contains the R-scripts to analyse the modelling results and create figures+tables.
+2_Apply_models -> Contains R and Python-scripts to run TabPFN with the different spatial techniques (Python), and kriging models (R).
+Figures -> Contains the boundaries of the fields (excluding SA.112 and RP.62).
+1_Prepare_datasets -> Contains the R-scripts to create the features for the spatial techniques (e.g., KpR).
+Residuals -> Contains the residuals for RK.
+Residuals -> Contains the datasets with adjusted spatial features to run TabPFN in Python.
+
+# Contact
+If you have trouble to run the code, please contact me (Jonas Schmidinger) at "jonas.schmidinger@uni-osnabrueck.de". 
+If you want to have access to coordinates of SA.112 and RP.62, you may get it granted by Stefan Paetzold (s.paetzold@uni-bonn.de).
+

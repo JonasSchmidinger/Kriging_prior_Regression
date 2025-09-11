@@ -20,6 +20,8 @@ Residuals -> Contains the residuals for RK.
 
 Residuals -> Contains the datasets with adjusted spatial features to run TabPFN in Python.
 
+docs -> Contains the html for the KpR-R tutorial.
+
 # Contact
 If you have trouble to run the code, please contact me (Jonas Schmidinger) at "jonas.schmidinger@uni-osnabrueck.de". 
 If you want to have access to coordinates of SA.112 and RP.62, you may get it granted by Stefan Paetzold (s.paetzold@uni-bonn.de).

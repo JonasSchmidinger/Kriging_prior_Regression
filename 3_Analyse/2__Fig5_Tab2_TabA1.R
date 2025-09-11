@@ -19,7 +19,7 @@ Results_table <- Results %>%
     `Median R2` = round(`Median R2`, 3),
     `SD R2` = round(`SD R2`, 3))
 
-Results_table_ordered <- Results_table[-c(1,3,9,10), ]
+Results_table_ordered <- Results_table[-c(1,3,10,11), ]
 Results_table_ordered <- Results_table_ordered[order(Results_table_ordered$`Mean R2`), ]
 Results_table_ordered
 write.csv(Results_table_ordered, "Tables/table1a.csv", row.names = FALSE)
@@ -147,4 +147,5 @@ store_table <- rbind(main_four_models_R2_average_median[order(main_four_models_R
                      , other_results_average_median[order(other_results_average_median$`Mean R2`), ])
 store_table
 write.csv(store_table, "Tables/table2.csv", row.names = FALSE)
+
 
